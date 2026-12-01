@@ -7,6 +7,7 @@
 زبان برنامه‌نویسی و نسخه: Python [3.12.6]
 
 روش اجرای برنامه
+
 From the project root, run:
 
 ```bash
