@@ -40,7 +40,7 @@ python -m pip install -r requirements.txt
 ابتدا در ترمینال اول سرویس وب را اجرا کنید:
 
 ```bash
-python app.py
+python -m services.app
 ```
 
 سپس در ترمینال دوم برنامه اصلی را اجرا کنید:
